@@ -170,7 +170,7 @@ Versão em alta qualidade: [Download do vídeo](docs/demo.mp4)
 
 🎯 Objetivos do Projeto
 
-- Este projeto foi desenvolvido com foco em:
+Este projeto foi desenvolvido com foco em:
 
 - automação de análise financeira
 
