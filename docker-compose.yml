@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  stock-report:
+    image: stock-auto-report
+    volumes:
+      - ./logo.png:/assets/logo.png
+      - ./outputs:/app/outputs
+    command: >
+      ${TICKERS}
+      "${AUTHOR}"

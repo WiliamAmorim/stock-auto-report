@@ -1,0 +1,27 @@
+# Ambiente virtual
+venv/
+.env
+
+# Cache Python
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Outputs gerados pelo projeto
+outputs/
+
+# Imagens geradas temporariamente
+*.png
+
+# Arquivos de IDE
+.vscode/
+.idea/
